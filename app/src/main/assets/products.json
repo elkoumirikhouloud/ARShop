@@ -1,0 +1,274 @@
+{
+  "products": [
+    {
+      "id": "sofa",
+      "name": "Oslo 3-Seat Sofa",
+      "category": "Living room",
+      "price": 449.0,
+      "widthCm": 200,
+      "depthCm": 84,
+      "heightCm": 94,
+      "shape": "sofa",
+      "model": "models/loungeSofa.glb",
+      "description": "Comfortable 3-seat sofa with a soft fabric cover.",
+      "colors": [
+        "#EF5E57"
+      ],
+      "colorNames": [
+        "Original"
+      ]
+    },
+    {
+      "id": "design-sofa",
+      "name": "Blue Design Sofa",
+      "category": "Living room",
+      "price": 599.0,
+      "widthCm": 220,
+      "depthCm": 81,
+      "heightCm": 79,
+      "shape": "sofa",
+      "model": "models/loungeDesignSofa.glb",
+      "description": "Modern sofa with slim metal legs.",
+      "colors": [
+        "#5B84DD"
+      ],
+      "colorNames": [
+        "Original"
+      ]
+    },
+    {
+      "id": "armchair",
+      "name": "Red Armchair",
+      "category": "Living room",
+      "price": 249.0,
+      "widthCm": 90,
+      "depthCm": 75,
+      "heightCm": 84,
+      "shape": "sofa",
+      "model": "models/loungeChair.glb",
+      "description": "Cosy armchair for reading.",
+      "colors": [
+        "#EF5E57"
+      ],
+      "colorNames": [
+        "Original"
+      ]
+    },
+    {
+      "id": "coffee-table",
+      "name": "Wooden Coffee Table",
+      "category": "Living room",
+      "price": 89.0,
+      "widthCm": 110,
+      "depthCm": 67,
+      "heightCm": 38,
+      "shape": "table",
+      "model": "models/tableCoffee.glb",
+      "description": "Low table with a lower shelf.",
+      "colors": [
+        "#E59A64"
+      ],
+      "colorNames": [
+        "Original"
+      ]
+    },
+    {
+      "id": "tv-cabinet",
+      "name": "TV Cabinet",
+      "category": "Living room",
+      "price": 159.0,
+      "widthCm": 160,
+      "depthCm": 50,
+      "heightCm": 62,
+      "shape": "box",
+      "model": "models/cabinetTelevision.glb",
+      "description": "Low cabinet with space for a TV and devices.",
+      "colors": [
+        "#E59A64"
+      ],
+      "colorNames": [
+        "Original"
+      ]
+    },
+    {
+      "id": "dining-table",
+      "name": "Dining Table",
+      "category": "Dining room",
+      "price": 299.0,
+      "widthCm": 180,
+      "depthCm": 96,
+      "heightCm": 70,
+      "shape": "table",
+      "model": "models/table.glb",
+      "description": "Solid wood table for 6 people.",
+      "colors": [
+        "#E59A64"
+      ],
+      "colorNames": [
+        "Original"
+      ]
+    },
+    {
+      "id": "dining-chair",
+      "name": "Modern Dining Chair",
+      "category": "Dining room",
+      "price": 59.0,
+      "widthCm": 42,
+      "depthCm": 42,
+      "heightCm": 97,
+      "shape": "box",
+      "model": "models/chairModernCushion.glb",
+      "description": "Metal chair with a blue cushion.",
+      "colors": [
+        "#5B84DD"
+      ],
+      "colorNames": [
+        "Original"
+      ]
+    },
+    {
+      "id": "desk",
+      "name": "Work Desk",
+      "category": "Office",
+      "price": 179.0,
+      "widthCm": 140,
+      "depthCm": 75,
+      "heightCm": 73,
+      "shape": "table",
+      "model": "models/desk.glb",
+      "description": "Desk with a drawer, ideal for studying.",
+      "colors": [
+        "#E59A64"
+      ],
+      "colorNames": [
+        "Original"
+      ]
+    },
+    {
+      "id": "office-chair",
+      "name": "Office Chair",
+      "category": "Office",
+      "price": 129.0,
+      "widthCm": 65,
+      "depthCm": 61,
+      "heightCm": 118,
+      "shape": "box",
+      "model": "models/chairDesk.glb",
+      "description": "Swivel chair with armrests.",
+      "colors": [
+        "#EF5E57"
+      ],
+      "colorNames": [
+        "Original"
+      ]
+    },
+    {
+      "id": "double-bed",
+      "name": "Double Bed",
+      "category": "Bedroom",
+      "price": 399.0,
+      "widthCm": 178,
+      "depthCm": 210,
+      "heightCm": 70,
+      "shape": "box",
+      "model": "models/bedDouble.glb",
+      "description": "Double bed frame with headboard (mattress 160 x 200).",
+      "colors": [
+        "#F8FFFF"
+      ],
+      "colorNames": [
+        "Original"
+      ]
+    },
+    {
+      "id": "console",
+      "name": "Console Table",
+      "category": "Bedroom",
+      "price": 119.0,
+      "widthCm": 100,
+      "depthCm": 42,
+      "heightCm": 72,
+      "shape": "table",
+      "model": "models/sideTableDrawers.glb",
+      "description": "Narrow table with two drawers.",
+      "colors": [
+        "#E59A64"
+      ],
+      "colorNames": [
+        "Original"
+      ]
+    },
+    {
+      "id": "bookshelf",
+      "name": "Open Bookshelf",
+      "category": "Storage",
+      "price": 99.0,
+      "widthCm": 80,
+      "depthCm": 50,
+      "heightCm": 176,
+      "shape": "shelf",
+      "model": "models/bookcaseOpen.glb",
+      "description": "4-level open shelf for books and decoration.",
+      "colors": [
+        "#E59A64"
+      ],
+      "colorNames": [
+        "Original"
+      ]
+    },
+    {
+      "id": "floor-lamp",
+      "name": "Floor Lamp",
+      "category": "Lighting",
+      "price": 49.0,
+      "widthCm": 28,
+      "depthCm": 33,
+      "heightCm": 160,
+      "shape": "lamp",
+      "model": "models/lampRoundFloor.glb",
+      "description": "Floor lamp with a warm shade.",
+      "colors": [
+        "#FFE996"
+      ],
+      "colorNames": [
+        "Original"
+      ]
+    },
+    {
+      "id": "plant",
+      "name": "Potted Plant",
+      "category": "Decoration",
+      "price": 29.0,
+      "widthCm": 32,
+      "depthCm": 37,
+      "heightCm": 100,
+      "shape": "cylinder",
+      "model": "models/pottedPlant.glb",
+      "description": "Large indoor plant in a wooden pot.",
+      "colors": [
+        "#AD744C"
+      ],
+      "colorNames": [
+        "Original"
+      ]
+    },
+    {
+      "id": "rug",
+      "name": "Red Rug",
+      "category": "Decoration",
+      "price": 79.0,
+      "widthCm": 230,
+      "depthCm": 135,
+      "heightCm": 1,
+      "shape": "box",
+      "model": "models/rugRectangle.glb",
+      "description": "Soft rectangular rug with a border.",
+      "colors": [
+        "#F05E57"
+      ],
+      "colorNames": [
+        "Original"
+      ]
+    }
+  ]
+}

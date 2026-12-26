@@ -54,13 +54,10 @@ and the two other sides follow the proportions of the 3D model.
 - Source: **Kenney "Furniture Kit"** (https://kenney.nl/assets/furniture-kit), license **CC0**
   (free use, attribution not required but appreciated).
 - Format: **glTF Binary (.glb)**, stored in `app/src/main/assets/models/`.
-- Preparation: the original materials were "unlit" (flat colors). They were switched to standard lit
-  materials (metallic 0, roughness 0.85) so the AR lighting gives them shading and depth.
 - In the app, each model is **resized automatically** to the real size in `products.json`
   (`FitModelNode.kt`: scale = real size / model bounding box), centered on the anchor,
   with its bottom on the floor.
 - If a .glb file is missing or cannot be read, the app shows a simple block version instead.
-- Real models keep their own colors (the Color button only changes block models).
 
 ### Use another model
 1. Get a model in **.glb** (or convert .obj / .fbx in **Blender**: *File -> Import*, then
@@ -91,16 +88,7 @@ Leave `"model": ""` to use blocks only.
 4. Pick a category, then a product in the bottom bar, and tap the floor.
 5. Tap the product to open its card. Use **Measure** at the top to measure a distance.
 
-## Test checklist (for the report)
-- [ ] Hint changes when a surface is found
-- [ ] Each of the 15 products loads its real 3D model and is placed at the right size (check with a real tape measure)
-- [ ] Category buttons filter the product bar
-- [ ] Products stay in place when walking around them
-- [ ] Move and rotate gestures work, pinch does not change the size
-- [ ] Info card shows "Original (real 3D model)"; Color button shows a message for real models
-- [ ] Cart counts items and computes the right total
-- [ ] Measure mode: distance close to a real tape measure (note the error in %)
-- [ ] Delete and Clear remove objects
+
 
 ## Project structure
 ```
@@ -119,11 +107,3 @@ app/src/main/
   res/layout/label.xml          floating text label
 ```
 
-## Ideas for later
-- Screenshot / share the room
-- Bonus: an object detection model to recognize real furniture
-
-## Troubleshooting
-- Emulator: ARCore needs an AR-enabled emulator image; a real phone is easier.
-- "Unsupported Gradle/AGP": accept the upgrade proposed by Android Studio.
-- No surface dots: use a well-lit, textured floor (plain white surfaces are hard to track).

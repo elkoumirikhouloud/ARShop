@@ -5,7 +5,7 @@ the catalog, taps the floor, and a **real-size** 3D version appears in the room 
 price. The user can walk around it, move it, rotate it, change its color, measure the free space,
 and add it to a shopping cart.
 
-No AI model is used: everything relies on ARCore tracking.
+
 
 ## AR technologies used (course requirements)
 - **Markerless tracking** - ARCore detects floors and tables by itself (camera + motion sensors),
